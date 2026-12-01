@@ -1,3 +1,5 @@
+API key is AQ.Ab8RN6L5pGLPntGPHNovMmJaE9EfnUoDJ2yfSr-Fx3SVA0UV7A
+
 # SkillSync AI — Resume–Job Match Intelligence
 
 A zero-dependency, single-file (`index.html`) Resume–Job Match Checker built for hackathons. It combines a **deterministic offline skill & context engine** with **Gemini AI deep analysis**, post-LLM skill validation, and tailored resume bullet suggestions.
